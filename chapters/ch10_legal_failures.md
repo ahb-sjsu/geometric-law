@@ -261,7 +261,7 @@ Why does gauge breaking occur? The geometric framework identifies three mechanis
 >
 > *Rivera is not a bad judge. She is, by most measures, an excellent one — thoughtful, hardworking, committed to equal justice. But the geometric pathologies are not about individual virtue. They are structural features of the system in which she operates. A well-intentioned judge working in a system with corrupted heuristics, hijacked objectives, inescapable local minima, and broken gauge symmetry will produce systematically flawed outputs — not because of personal failing, but because the geometry of the space she navigates has been distorted.*
 >
-> *The question is not whether Rivera is a good judge. The question is whether the judicial complex in which she operates has the right geometry. The answer, on the evidence, is that it does not — and the four pathologies identified in this chapter are the specific diagnoses.*
+> *The question is not whether Rivera is a good judge. The question is whether the judicial complex in which she operates has the right geometry. The answer, in this hypothetical, is that it does not — and the four pathologies identified in this chapter are the specific diagnoses.*
 
 ---
 

@@ -469,7 +469,7 @@ The Supreme Court's recent decision in *Students for Fair Admissions v. Harvard*
 > | Ethnicity (Hispanic vs. non-Hispanic) | 0.067 | 6.7% sentence variation |
 > | Age (under 30 vs. over 30) | 0.034 | 3.4% sentence variation |
 >
-> *The racial LBI is the highest — nearly one-fifth of the sentence depends on a variable that should have zero effect. The sex-based LBI is also substantial. These numbers invert the ordering that the tiers of scrutiny predict: the characteristics subject to the strictest scrutiny (race) show the largest violations, suggesting that the strict scrutiny framework, while correct in its identification of high-risk transformations, has not succeeded in making the system invariant under those transformations.*
+> *The racial LBI is the highest — nearly one-fifth of the sentence depends on a variable that should have zero effect. The sex-based LBI is also substantial. These numbers invert the ordering that the tiers of scrutiny predict: the characteristics subject to the strictest scrutiny (race) show the largest violations. Measured figures with this pattern would suggest that the strict scrutiny framework, while correct in its identification of high-risk transformations, had not succeeded in making the system invariant under those transformations.*
 >
 > *Rivera looks at her own sentencing record. She has sentenced 247 defendants in drug cases over her twenty years on the bench. She asks her clerk to run the same analysis on her own data. The result: $\text{LBI}_{\text{race}} = 0.038$. Her own sentences show much less racial gauge variation than the district average. But $\text{LBI}_{\text{sex}} = 0.127$ — she gives substantially shorter sentences to women than to comparable men. She had not been aware of this pattern.*
 >

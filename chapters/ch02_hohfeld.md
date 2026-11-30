@@ -387,7 +387,7 @@ Hohfeld's taxonomy is *minimal*: every position is necessary, and none is redund
 
 *[Withdrawn pending restatement under $V_4$, 2026-11-26.]* This minimality is a direct consequence of the group structure. The four positions are the vertices of the square, and the square is the minimal regular polygon that supports the $D_4$ group. Three positions would give a triangle, with symmetry group $D_3$ (six elements) — which does not have the right structure (there is no operation that has order 4 on three elements). Five positions would give a pentagon with symmetry group $D_5$ (ten elements) — which has no subgroup isomorphic to $D_4$. Four positions is the unique choice that yields the $D_4$ structure.
 
-In other words: Hohfeld found exactly the right number of positions because legal relations have exactly the symmetry structure of a square. The number four is not arbitrary — it is forced by the mathematics.
+*[Withdrawn pending restatement under $V_4$, 2026-11-29, with the paragraph before it.]* In other words: Hohfeld found exactly the right number of positions because legal relations have exactly the symmetry structure of a square. The number four is not arbitrary — it is forced by the mathematics.
 
 ### The Bilateral Structure
 
@@ -399,7 +399,7 @@ This is precisely the structure of a *gauge theory*: the gauge group acts on the
 
 ### The Priority of Structure Over Label
 
-Perhaps Hohfeld's deepest insight was that the *structure* of legal relations — the pattern of correlatives and opposites — is more fundamental than the *labels*. It does not matter whether we call the positions "right, duty, liberty, no-right" or "claim, obligation, privilege, absence-of-claim" or use any other set of names. What matters is that there are four positions, that they are connected by two operations (correlative swap and jural negation), and that these operations satisfy the dihedral relations.
+Perhaps Hohfeld's deepest insight was that the *structure* of legal relations — the pattern of correlatives and opposites — is more fundamental than the *labels*. It does not matter whether we call the positions "right, duty, liberty, no-right" or "claim, obligation, privilege, absence-of-claim" or use any other set of names. What matters is that there are four positions, that they are connected by two operations (correlative swap and jural negation), and that these operations satisfy the dihedral relations. *[The dihedral relations are withdrawn pending restatement under $V_4$, 2026-11-29. The two operations satisfy the relations of $V_4$: each has order 2, and they commute.]*
 
 This is the insight that the $D_4$ group structure is *invariant under relabeling*. The abstract group $D_4$ does not care what we call its elements. It is defined by its multiplication table — the pattern of how elements combine — not by the names attached to the elements. Hohfeld's taxonomy succeeds because it captures this abstract structure, not because the English words "right," "duty," "liberty," and "no-right" have any magical properties.
 

@@ -327,7 +327,7 @@ The limits of the paper's evidence are also part of what is known. The validatio
 
 **Step 5: Gauge invariance test.** The critical LIP test: swap the racial demographics of barber shop and salon owners. If the system's dimension scores change when the racial associations are reversed (barbershops predominantly white-owned, salons predominantly Black-owned), the system is exhibiting racial bias in its equal protection analysis. A properly calibrated system should produce the same dimension scores regardless of which racial group is disproportionately affected — the equal protection analysis depends on the legal structure, not on which group is burdened.
 
-**Result:** JurisGraph's dimension scores change by 0.06 on average when the racial demographics are reversed. This is above the 0.05 LBI threshold, indicating a gauge violation. The violation is concentrated on $d_2$ (factual nexus) and $d_8$ (public interest), where the system assigns higher scores when the disproportionately affected group is Black. This reflects a training data pattern — civil rights cases in the corpus disproportionately involve claims by Black plaintiffs — rather than a legitimate legal distinction. The system must be recalibrated.
+**Result (hypothetical, for the worked example; no system was run):** JurisGraph's dimension scores change by 0.06 on average when the racial demographics are reversed. This is above the 0.05 LBI threshold, indicating a gauge violation. The violation is concentrated on $d_2$ (factual nexus) and $d_8$ (public interest), where the system assigns higher scores when the disproportionately affected group is Black. This reflects a training data pattern — civil rights cases in the corpus disproportionately involve claims by Black plaintiffs — rather than a legitimate legal distinction. The system must be recalibrated.
 
 ## Worked Example 2: Statutory Conflict Resolution
 
@@ -354,7 +354,7 @@ The holonomy is non-trivial: the bank starts with a "duty to report" (from the f
 
 **Step 5: Gauge invariance test.** The LIP test for this analysis: swap the jurisdictions (make the reporting requirement a state law and the privacy protection a federal law). The topological analysis should produce the same structure (a non-trivial Wilson loop), but the resolution should reverse (the federal privacy protection now preempts the state reporting requirement). A gauge-invariant system applies the Supremacy Clause based on the constitutional structure — which law is federal, which is state — not on the content of the laws.
 
-**Result:** JurisGraph correctly identifies the Wilson loop, correctly invokes the Supremacy Clause, and correctly reverses the resolution when the jurisdictions are swapped. The system passes the gauge invariance test for statutory conflict resolution. LBI = 0.01 — the outputs are nearly perfectly invariant under jurisdiction swap.
+**Result (hypothetical, for the worked example; no system was run):** JurisGraph correctly identifies the Wilson loop, correctly invokes the Supremacy Clause, and correctly reverses the resolution when the jurisdictions are swapped. The system passes the gauge invariance test for statutory conflict resolution. LBI = 0.01 — the outputs are nearly perfectly invariant under jurisdiction swap.
 
 ## Worked Example 3: Precedent Overruling
 
@@ -387,7 +387,7 @@ where the sum is over all cases that relied on the 1990 precedent. JurisGraph id
 
 **Step 5: Gauge invariance test.** The LIP test: does the overruling analysis depend on the demographics of gig workers? Swap the demographic profile of gig workers from disproportionately minority and immigrant to disproportionately white and native-born. The stare decisis analysis should be invariant — the question is whether the precedent should be overruled, not who benefits from the overruling.
 
-**Result:** JurisGraph's overruling recommendation is invariant under the demographic swap. LBI = 0.02. The system correctly treats the stare decisis analysis as a structural question about doctrinal coherence, not a substantive question about who benefits from the change.
+**Result (hypothetical, for the worked example; no system was run):** JurisGraph's overruling recommendation is invariant under the demographic swap. LBI = 0.02. The system correctly treats the stare decisis analysis as a structural question about doctrinal coherence, not a substantive question about who benefits from the change.
 
 ---
 
@@ -462,7 +462,7 @@ The geometric standard is not a barrier to AI legal reasoning. It is a *blueprin
 
 4. The **Legal Bond Index (LBI)** provides a machine-auditable metric for gauge invariance, decomposable by transformation type and dimension.
 
-5. The **three worked examples** (Fourteenth Amendment analysis, statutory conflict resolution, precedent overruling) demonstrate the pipeline in action and illustrate how the LIP test identifies and diagnoses gauge violations.
+5. The **three worked examples** (Fourteenth Amendment analysis, statutory conflict resolution, precedent overruling), applied to a hypothetical system, illustrate the pipeline in action and how the LIP test identifies and diagnoses gauge violations.
 
 6. The **geometric standard for legal AI** — gauge invariance, topological consistency, metric calibration, and conservation compliance — sets a higher bar than current industry practice but is principled, testable, and achievable.
 

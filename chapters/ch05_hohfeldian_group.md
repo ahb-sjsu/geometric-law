@@ -25,7 +25,7 @@
 >
 > **What is withdrawn pending restatement under $V_4$** is the Octahedral Gauge Group theorem ($D_4 \rtimes_\varphi D_4$, its order 64 and the coupling homomorphism of the Technical Appendix), every statement that invokes 64 transformations, and the derivation of the order-dependence of legal tests from a non-abelian gauge group, including the non-abelian commutator in the curvature. $V_4$ is abelian, and no non-abelian group of the octad has been established. Where the text writes $D_4$ for the group of one square, read $V_4$. Where it writes $G_{\mathfrak{H}}$, read the group of Hohfeldian relabelings, whose structure for the full octad is open.
 
-Chapter 2 showed that Hohfeld's first square of legal relations — right, duty, liberty, no-right — has the symmetry structure of the dihedral group $D_4$. The correlative operation and the jural opposite operation generate an 8-element group acting on the four positions.
+Chapter 2 showed that Hohfeld's first square of legal relations — right, duty, liberty, no-right — has the symmetry structure of the dihedral group $D_4$. The correlative operation and the jural opposite operation generate an 8-element group acting on the four positions. *[Withdrawn pending restatement under $V_4$, 2026-11-29. As Chapter 2 states, the two operations generate the Klein four-group $V_4$, of order 4.]*
 
 But law requires more than the first square. The full Hohfeldian system has *eight* positions, arranged in two squares:
 
@@ -38,11 +38,11 @@ But law requires more than the first square. The full Hohfeldian system has *eig
 
 The first square captures *first-order* legal relations — relations about acts ("A has a right that B do $\varphi$"). The second square captures *second-order* legal relations — relations about legal relations themselves ("A has the power to alter B's legal position").
 
-Each square individually has $D_4$ symmetry, as Chapter 2 established. The question is: what is the symmetry of the *combined* octad?
+Each square individually has $D_4$ symmetry, as Chapter 2 established. *[$D_4$ is withdrawn here, 2026-11-29: on each square the two operations generate $V_4$, as Chapter 2 states.]* The question is: what is the symmetry of the *combined* octad?
 
 ### The Naive Answer: $D_4 \times D_4$
 
-The simplest possibility is that the two squares are independent — that the symmetry of the octad is the direct product $D_4 \times D_4$. This would mean that transformations of first-order positions are independent of transformations of second-order positions. You could swap Right and Duty (a first-order correlative transformation) without affecting Power and Liability, and vice versa.
+*[Withdrawn pending restatement under $V_4$, 2026-11-29. The question this subsection asks, whether the two squares transform independently, stands.]* The simplest possibility is that the two squares are independent — that the symmetry of the octad is the direct product $D_4 \times D_4$. This would mean that transformations of first-order positions are independent of transformations of second-order positions. You could swap Right and Duty (a first-order correlative transformation) without affecting Power and Liability, and vice versa.
 
 In the ethical domain, this is approximately correct. Ethical analysis typically involves only first-order positions (rights, duties, liberties, no-rights), and the second-order positions (powers, immunities) play a limited role. The *Geometric Ethics* programme once used $D_4$ for the first square and $D_4 \times D_4$ for the full moral gauge group when the second square is included; it withdrew both in version 1.25 (the group of the two demonstrated operations is $V_4$).
 
@@ -220,7 +220,7 @@ The Wilson loop also provides a *measure* of the inconsistency. The holonomy $W(
 
 ### The Fiber Bundle Structure
 
-The judicial complex $\mathcal{K}$ is the *base space*. At each vertex $c \in \mathcal{K}$, the Hohfeldian octad defines a *fiber* — the set of possible Hohfeldian configurations at that vertex. The gauge group $G_{\mathfrak{H}} = D_4 \rtimes D_4$ acts on each fiber, permuting the Hohfeldian labels.
+The judicial complex $\mathcal{K}$ is the *base space*. At each vertex $c \in \mathcal{K}$, the Hohfeldian octad defines a *fiber* — the set of possible Hohfeldian configurations at that vertex. The gauge group $G_{\mathfrak{H}} = D_4 \rtimes D_4$ acts on each fiber, permuting the Hohfeldian labels. *[The group $D_4 \rtimes D_4$ is withdrawn pending restatement under $V_4$, 2026-11-29. Read $G_{\mathfrak{H}}$ as the group of Hohfeldian relabelings, whose structure for the full octad is open.]*
 
 A *section* of this fiber bundle is a choice of Hohfeldian labels at each vertex — a global assignment of rights, duties, liberties, and so on to all the parties in all the decided cases. A *connection* is a rule for how the Hohfeldian labels transform as you move from one vertex to another along an edge.
 
